@@ -22,8 +22,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,c,cpp,py,ts,js,php,html,css,sass,tailwind,nodejs&perline=12" alt="Languages" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,docker,git,linux,bash,gtk,unity&perline=12" alt="Tools" />
-  <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="MariaDB" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql&perline=12" alt="Databases" height="48" /><img src="assets/mariadb.svg" alt="MariaDB" width="48" height="48" hspace="8" /><img src="https://skillicons.dev/icons?i=mongodb,firebase,docker,git,linux,bash,gtk,unity&perline=12" alt="Tools" height="48" />
 </p>
 
 ### 📊 GitHub stats
