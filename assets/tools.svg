@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-label="JUDAS-OS · PANTALLA 2">
+<title>JUDAS-OS · PANTALLA 2</title>
+<defs>
+  <radialGradient id="scr" cx="50%" cy="45%" r="75%">
+    <stop offset="0" stop-color="#2a1a04"/>
+    <stop offset="1" stop-color="#0b0702"/>
+  </radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="2" fill="#000" opacity=".28"/>
+  </pattern>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffb000" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffb000" stop-opacity=".07"/>
+    <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+    <stop offset=".65" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+  </radialGradient>
+  <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="clip"><rect x="22" y="22" width="916" height="342" rx="18"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Courier New', 'Lucida Console', ui-monospace, monospace; fill: #ffb000; }
+  .soft { fill: #ffcf70; }
+  .dim { fill: #b8872f; }
+  .ink { fill: #140d02; font-weight: 700; }
+  .b { font-weight: 700; }
+  .screen { animation: flicker 6s infinite steps(1); }
+  .sweep { animation: sweep 7s linear infinite; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes flicker { 0%,100% { opacity: 1 } 47% { opacity: .93 } 48% { opacity: 1 } 81% { opacity: .96 } 82% { opacity: 1 } }
+  @keyframes sweep { from { transform: translateY(-120px) } to { transform: translateY(440px) } }
+  @keyframes blink { 50% { opacity: 0 } }
+  @keyframes on { to { opacity: 1 } }
+  
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; }
+    .sweep { display: none; }
+  }
+</style>
+<rect width="960" height="400" rx="28" fill="#1c1812" stroke="#3a3024" stroke-width="2"/>
+<g clip-path="url(#clip)">
+  <rect x="22" y="22" width="916" height="342" fill="url(#scr)"/>
+  <g class="screen" filter="url(#glow)"><text x="56" y="66" font-size="18" class="soft">C:\&gt; DIR /HERRAMIENTAS</text><rect x="56" y="84" width="150" height="28" fill="#ffb000"/><text x="68" y="104" font-size="16" class="ink" letter-spacing="1">LENGUAJES</text><text x="230" y="104" font-size="17" >RUST · C · C++ · TYPESCRIPT · JAVASCRIPT · PYTHON · PHP</text><rect x="56" y="124" width="150" height="28" fill="#ffb000"/><text x="68" y="144" font-size="16" class="ink" letter-spacing="1">WEB</text><text x="230" y="144" font-size="17" >HTML · CSS · SASS · TAILWIND · ASTRO · NODE.JS</text><rect x="56" y="164" width="150" height="28" fill="#ffb000"/><text x="68" y="184" font-size="16" class="ink" letter-spacing="1">DATOS</text><text x="230" y="184" font-size="17" >POSTGRESQL · MYSQL · MARIADB · MONGODB · FIREBASE · DRIZZLE</text><rect x="56" y="204" width="150" height="28" fill="#ffb000"/><text x="68" y="224" font-size="16" class="ink" letter-spacing="1">INFRA</text><text x="230" y="224" font-size="17" >CLOUDFLARE · DOCKER · GIT · LINUX · BASH</text><rect x="56" y="244" width="150" height="28" fill="#ffb000"/><text x="68" y="264" font-size="16" class="ink" letter-spacing="1">OTROS</text><text x="230" y="264" font-size="17" >GTK · UNITY</text><text x="56" y="316" font-size="16" class="dim">26 ARCHIVO(S)  ·  100% HECHO A MANO</text><text x="56" y="346" font-size="18" class="soft">C:\&gt;</text><rect class="cur" x="118" y="331" width="11" height="18" fill="#ffb000"/></g>
+  <rect class="sweep" x="22" y="0" width="916" height="120" fill="url(#bar)"/>
+  <rect x="22" y="22" width="916" height="342" fill="url(#scan)"/>
+  <rect x="22" y="22" width="916" height="342" fill="url(#vig)"/>
+</g>
+<text x="28" y="387" font-size="12" class="dim b" letter-spacing="3">JUDAS-OS · PANTALLA 2</text>
+<circle cx="916" cy="382" r="4" fill="#ffb000" opacity=".9"/>
+<text x="904" y="387" font-size="11" class="dim" text-anchor="end" letter-spacing="2">PWR</text>
+</svg>

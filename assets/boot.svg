@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-label="JUDAS-OS · PANTALLA 1">
+<title>JUDAS-OS · PANTALLA 1</title>
+<defs>
+  <radialGradient id="scr" cx="50%" cy="45%" r="75%">
+    <stop offset="0" stop-color="#2a1a04"/>
+    <stop offset="1" stop-color="#0b0702"/>
+  </radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="2" fill="#000" opacity=".28"/>
+  </pattern>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffb000" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffb000" stop-opacity=".07"/>
+    <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+    <stop offset=".65" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+  </radialGradient>
+  <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="clip"><rect x="22" y="22" width="916" height="372" rx="18"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Courier New', 'Lucida Console', ui-monospace, monospace; fill: #ffb000; }
+  .soft { fill: #ffcf70; }
+  .dim { fill: #b8872f; }
+  .ink { fill: #140d02; font-weight: 700; }
+  .b { font-weight: 700; }
+  .screen { animation: flicker 6s infinite steps(1); }
+  .sweep { animation: sweep 7s linear infinite; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes flicker { 0%,100% { opacity: 1 } 47% { opacity: .93 } 48% { opacity: 1 } 81% { opacity: .96 } 82% { opacity: 1 } }
+  @keyframes sweep { from { transform: translateY(-120px) } to { transform: translateY(470px) } }
+  @keyframes blink { 50% { opacity: 0 } }
+  @keyframes on { to { opacity: 1 } }
+  .l { opacity: 0; animation: on .01s steps(1) forwards; }
+  .l0 { animation-delay: 0.90s; }
+  .l1 { animation-delay: 1.35s; }
+  .l2 { animation-delay: 1.80s; }
+  .l3 { animation-delay: 2.25s; }
+  .l4 { animation-delay: 2.70s; }
+  .l5 { animation-delay: 3.15s; }
+  .l6 { animation-delay: 3.60s; }
+  .l7 { animation-delay: 4.05s; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; }
+    .sweep { display: none; }
+  }
+</style>
+<rect width="960" height="430" rx="28" fill="#1c1812" stroke="#3a3024" stroke-width="2"/>
+<g clip-path="url(#clip)">
+  <rect x="22" y="22" width="916" height="372" fill="url(#scr)"/>
+  <g class="screen" filter="url(#glow)"><g fill="#ffb000"><rect x="90" y="58" width="11" height="11"/><rect x="103" y="58" width="11" height="11"/><rect x="116" y="58" width="11" height="11"/><rect x="103" y="71" width="11" height="11"/><rect x="103" y="84" width="11" height="11"/><rect x="103" y="97" width="11" height="11"/><rect x="64" y="110" width="11" height="11"/><rect x="103" y="110" width="11" height="11"/><rect x="64" y="123" width="11" height="11"/><rect x="103" y="123" width="11" height="11"/><rect x="77" y="136" width="11" height="11"/><rect x="90" y="136" width="11" height="11"/><rect x="142" y="58" width="11" height="11"/><rect x="194" y="58" width="11" height="11"/><rect x="142" y="71" width="11" height="11"/><rect x="194" y="71" width="11" height="11"/><rect x="142" y="84" width="11" height="11"/><rect x="194" y="84" width="11" height="11"/><rect x="142" y="97" width="11" height="11"/><rect x="194" y="97" width="11" height="11"/><rect x="142" y="110" width="11" height="11"/><rect x="194" y="110" width="11" height="11"/><rect x="142" y="123" width="11" height="11"/><rect x="194" y="123" width="11" height="11"/><rect x="155" y="136" width="11" height="11"/><rect x="168" y="136" width="11" height="11"/><rect x="181" y="136" width="11" height="11"/><rect x="220" y="58" width="11" height="11"/><rect x="233" y="58" width="11" height="11"/><rect x="246" y="58" width="11" height="11"/><rect x="259" y="58" width="11" height="11"/><rect x="220" y="71" width="11" height="11"/><rect x="272" y="71" width="11" height="11"/><rect x="220" y="84" width="11" height="11"/><rect x="272" y="84" width="11" height="11"/><rect x="220" y="97" width="11" height="11"/><rect x="272" y="97" width="11" height="11"/><rect x="220" y="110" width="11" height="11"/><rect x="272" y="110" width="11" height="11"/><rect x="220" y="123" width="11" height="11"/><rect x="272" y="123" width="11" height="11"/><rect x="220" y="136" width="11" height="11"/><rect x="233" y="136" width="11" height="11"/><rect x="246" y="136" width="11" height="11"/><rect x="259" y="136" width="11" height="11"/><rect x="311" y="58" width="11" height="11"/><rect x="324" y="58" width="11" height="11"/><rect x="337" y="58" width="11" height="11"/><rect x="298" y="71" width="11" height="11"/><rect x="350" y="71" width="11" height="11"/><rect x="298" y="84" width="11" height="11"/><rect x="350" y="84" width="11" height="11"/><rect x="298" y="97" width="11" height="11"/><rect x="311" y="97" width="11" height="11"/><rect x="324" y="97" width="11" height="11"/><rect x="337" y="97" width="11" height="11"/><rect x="350" y="97" width="11" height="11"/><rect x="298" y="110" width="11" height="11"/><rect x="350" y="110" width="11" height="11"/><rect x="298" y="123" width="11" height="11"/><rect x="350" y="123" width="11" height="11"/><rect x="298" y="136" width="11" height="11"/><rect x="350" y="136" width="11" height="11"/><rect x="389" y="58" width="11" height="11"/><rect x="402" y="58" width="11" height="11"/><rect x="415" y="58" width="11" height="11"/><rect x="428" y="58" width="11" height="11"/><rect x="376" y="71" width="11" height="11"/><rect x="376" y="84" width="11" height="11"/><rect x="389" y="97" width="11" height="11"/><rect x="402" y="97" width="11" height="11"/><rect x="415" y="97" width="11" height="11"/><rect x="428" y="110" width="11" height="11"/><rect x="428" y="123" width="11" height="11"/><rect x="376" y="136" width="11" height="11"/><rect x="389" y="136" width="11" height="11"/><rect x="402" y="136" width="11" height="11"/><rect x="415" y="136" width="11" height="11"/></g><text x="490" y="84" font-size="15" class="dim" letter-spacing="2">SISTEMA LISTO</text><text x="490" y="118" font-size="26" class="b">HAGO WEBS QUE</text><text x="490" y="150" font-size="26" class="b">TRABAJAN POR TI</text><rect x="490" y="166" width="380" height="2" fill="#b8872f"/><text x="64" y="214" font-size="17" class="l l0 dim">JUDAS-OS v2.6  ·  (C) 1986-2026  ·  MEDELLÍN, COLOMBIA</text><text x="64" y="238" font-size="17" class="l l1 ">CHEQUEO DE MEMORIA ............... 640K OK</text><text x="64" y="262" font-size="17" class="l l2 ">CARGANDO rust.sys ..................... OK</text><text x="64" y="286" font-size="17" class="l l3 ">CARGANDO webs_para_negocios.exe ....... OK</text><text x="64" y="310" font-size="17" class="l l4 ">CARGANDO paginas_regalo.dll ........... OK</text><text x="64" y="334" font-size="17" class="l l5 soft">C:\&gt; whoami</text><text x="64" y="358" font-size="17" class="l l6 b">DESARROLLADOR FULL STACK  ·  RUSTACEAN</text><g class="l l7"><text x="64" y="382" font-size="17" class="soft">C:\&gt;</text><rect class="cur" x="124" y="367" width="11" height="18" fill="#ffb000"/></g></g>
+  <rect class="sweep" x="22" y="0" width="916" height="120" fill="url(#bar)"/>
+  <rect x="22" y="22" width="916" height="372" fill="url(#scan)"/>
+  <rect x="22" y="22" width="916" height="372" fill="url(#vig)"/>
+</g>
+<text x="28" y="417" font-size="12" class="dim b" letter-spacing="3">JUDAS-OS · PANTALLA 1</text>
+<circle cx="916" cy="412" r="4" fill="#ffb000" opacity=".9"/>
+<text x="904" y="417" font-size="11" class="dim" text-anchor="end" letter-spacing="2">PWR</text>
+</svg>

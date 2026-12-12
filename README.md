@@ -1,41 +1,50 @@
-<h1 align="center">Hi 👋, I'm Judas</h1>
-<h3 align="center">Full stack developer from Colombia 🇨🇴 · Rustacean 🦀</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/william-david-rodr%C3%ADguez-859a44314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:thetrollcrafttnt@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=judas9016&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-</p>
-
----
-
-### 🧑‍💻 About me
-
-- 🔭 Currently working on [**Cangrebot**](https://github.com/RustLangES/cangrebot), the Discord bot of the RustLangES community
-- 👯 Looking to collaborate on projects from [**RustLangES**](https://github.com/RustLangES)
-- 🌱 Currently learning **Rust, C and C++**
-- 💬 Ask me about **Rust**
-- ⚡ Fun fact: **all roads lead to Rust**
-
-### 🛠️ Languages and tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,py,ts,js,php,html,css,sass,tailwind,nodejs&perline=12" alt="Languages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql&perline=12" alt="Databases" height="48" /><img src="assets/mariadb.svg" alt="MariaDB" width="48" height="48" hspace="8" /><img src="https://skillicons.dev/icons?i=mongodb,firebase,docker,git,linux,bash,gtk,unity&perline=12" alt="Tools" height="48" />
-</p>
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=judas9016&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=judas9016&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="assets/boot.svg" width="100%" alt="JUDAS-OS arrancando: desarrollador full stack y rustacean en Medellín, Colombia. Hago webs que trabajan por ti." />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=judas9016&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <a href="https://www.linkedin.com/in/william-david-rodr%C3%ADguez-859a44314/"><img src="https://img.shields.io/badge/LINKEDIN-ffb000?style=for-the-badge&logo=linkedin&logoColor=140d02" alt="LinkedIn" /></a>
+  <a href="mailto:thetrollcrafttnt@gmail.com"><img src="https://img.shields.io/badge/CORREO-ffb000?style=for-the-badge&logo=gmail&logoColor=140d02" alt="Correo" /></a>
+  <img src="https://komarev.com/ghpvc/?username=judas9016&label=VISITANTES&color=ffb000&style=for-the-badge" alt="Visitantes" />
+</p>
+
+### `C:\JUDAS\> DIR /PROYECTOS`
+
+| ESTADO | PROGRAMA | QUÉ HACE |
+| :-- | :-- | :-- |
+| <code>●&nbsp;EN&nbsp;LÍNEA</code> | [**C.V. Laureles**](https://judas9016.github.io/cv-laureles/) | Web para un centro veterinario en Medellín: servicios y citas por WhatsApp |
+| <code>●&nbsp;EN&nbsp;LÍNEA</code> | [**Dental Bliss**](https://judas9016.github.io/dental-bliss/) | Web para una clínica odontológica en Envigado |
+| <code>●&nbsp;EN&nbsp;LÍNEA</code> | [**Registro de pacientes**](https://github.com/Judas9016/Registro-de-Pacientes-Margot) | Reemplaza el Excel semanal de un consultorio de psicología y exporta el reporte con el formato de la institución. Sin servidor |
+| <code>◐&nbsp;EN&nbsp;EL&nbsp;TALLER</code> | **Tienda base** | Tienda en línea con Astro, Cloudflare Workers y D1 |
+| <code>♥&nbsp;A&nbsp;MEDIDA</code> | **Páginas-regalo** | Cumpleaños, cartas y sorpresas interactivas, hechas a mano |
+| <code>⚙&nbsp;COMUNIDAD</code> | [**Cangrebot**](https://github.com/RustLangES/cangrebot) | El bot de Discord de la comunidad [RustLangES](https://github.com/RustLangES) |
+
+### `C:\JUDAS\> TYPE SOBRE_MI.TXT`
+
+```text
+> Aprendiendo ......... Rust, C y C++
+> Pregúntame por ...... Rust
+> Dato curioso ........ todos los caminos llevan a Rust
+```
+
+### `C:\JUDAS\> DIR /HERRAMIENTAS`
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Herramientas: Rust, C, C++, TypeScript, JavaScript, Python, PHP, HTML, CSS, Sass, Tailwind, Astro, Node.js, PostgreSQL, MySQL, MariaDB, MongoDB, Firebase, Drizzle, Cloudflare, Docker, Git, Linux, Bash, GTK y Unity" />
+</p>
+
+### `C:\JUDAS\> DIAGNOSTICO.EXE`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=judas9016&show_icons=true&hide_border=true&bg_color=140d02&title_color=ffb000&text_color=ffcf70&icon_color=ffb000&ring_color=ffb000&hide_rank=true&locale=es&card_width=420&custom_title=ESTADO%20DEL%20SISTEMA" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=judas9016&hide_border=true&background=140d02&ring=ffb000&fire=ff6a00&currStreakNum=ffb000&sideNums=ffcf70&currStreakLabel=ffb000&sideLabels=ffcf70&dates=b8872f&stroke=5c3d00&locale=es" alt="Racha de contribuciones" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=judas9016&theme=tokyonight&no-frame=true&margin-w=8&row=1" alt="Trophies" /></a>
+  <img src="assets/footer.svg" width="100%" alt="¿Tu negocio necesita página web? Escríbeme." />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/william-david-rodr%C3%ADguez-859a44314/"><img src="https://img.shields.io/badge/ESCR%C3%8DBEME_EN_LINKEDIN-ffb000?style=for-the-badge&logo=linkedin&logoColor=140d02" alt="Escríbeme en LinkedIn" /></a>
+  <a href="mailto:thetrollcrafttnt@gmail.com"><img src="https://img.shields.io/badge/M%C3%81NDAME_UN_CORREO-ffb000?style=for-the-badge&logo=gmail&logoColor=140d02" alt="Mándame un correo" /></a>
 </p>
